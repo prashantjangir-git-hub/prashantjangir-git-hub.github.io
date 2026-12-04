@@ -13,8 +13,17 @@
       "language": "Jupyter Notebook",
       "description": "A character-level Transformer trained on Gandhi's writings consisting about 79.4M characters and 228K Model parameters.",
       "html_url": "https://github.com/prashantjangir-git-hub/GandhiGPT",
+      "stargazers_count": 9,
+      "pushed_at": "2026-12-03T13:15:17Z"
+    },
+    {
+      "name": "prashantjangir-git-hub.github.io",
+      "fork": false,
+      "language": "HTML",
+      "description": "A thoughtfully designed digital space bringing projects, skills and development activity together through a clean, interactive interface.",
+      "html_url": "https://github.com/prashantjangir-git-hub/prashantjangir-git-hub.github.io",
       "stargazers_count": 0,
-      "pushed_at": "2026-12-02T16:49:05Z"
+      "pushed_at": "2026-12-03T07:20:57Z"
     },
     {
       "name": "prashantjangir-git-hub",
@@ -24,15 +33,6 @@
       "html_url": "https://github.com/prashantjangir-git-hub/prashantjangir-git-hub",
       "stargazers_count": 0,
       "pushed_at": "2026-12-02T12:50:41Z"
-    },
-    {
-      "name": "prashantjangir-git-hub.github.io",
-      "fork": false,
-      "language": "HTML",
-      "description": "A thoughtfully designed digital space bringing projects, skills and development activity together through a clean, interactive interface.",
-      "html_url": "https://github.com/prashantjangir-git-hub/prashantjangir-git-hub.github.io",
-      "stargazers_count": 0,
-      "pushed_at": "2026-12-02T02:30:05Z"
     },
     {
       "name": "Swiggy-Campus-Batch",
