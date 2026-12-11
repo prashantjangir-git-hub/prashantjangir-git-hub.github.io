@@ -8,6 +8,15 @@
   },
   "repos": [
     {
+      "name": "prashantjangir-git-hub.github.io",
+      "fork": false,
+      "language": "HTML",
+      "description": "A thoughtfully designed digital space bringing projects, skills and development activity together through a clean, interactive interface.",
+      "html_url": "https://github.com/prashantjangir-git-hub/prashantjangir-git-hub.github.io",
+      "stargazers_count": 0,
+      "pushed_at": "2026-12-10T22:45:26Z"
+    },
+    {
       "name": "GandhiGPT",
       "fork": false,
       "language": "Jupyter Notebook",
@@ -15,15 +24,6 @@
       "html_url": "https://github.com/prashantjangir-git-hub/GandhiGPT",
       "stargazers_count": 17,
       "pushed_at": "2026-12-10T15:23:17Z"
-    },
-    {
-      "name": "prashantjangir-git-hub.github.io",
-      "fork": false,
-      "language": "HTML",
-      "description": "A thoughtfully designed digital space bringing projects, skills and development activity together through a clean, interactive interface.",
-      "html_url": "https://github.com/prashantjangir-git-hub/prashantjangir-git-hub.github.io",
-      "stargazers_count": 0,
-      "pushed_at": "2026-12-10T03:01:47Z"
     },
     {
       "name": "prashantjangir-git-hub",
