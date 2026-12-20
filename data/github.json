@@ -8,6 +8,15 @@
   },
   "repos": [
     {
+      "name": "prashantjangir-git-hub.github.io",
+      "fork": false,
+      "language": "HTML",
+      "description": "A thoughtfully designed digital space bringing projects, skills and development activity together through a clean, interactive interface.",
+      "html_url": "https://github.com/prashantjangir-git-hub/prashantjangir-git-hub.github.io",
+      "stargazers_count": 0,
+      "pushed_at": "2026-12-20T17:24:45Z"
+    },
+    {
       "name": "Guarded-AI-Investment-Assistant",
       "fork": false,
       "language": "Python",
@@ -15,15 +24,6 @@
       "html_url": "https://github.com/prashantjangir-git-hub/Guarded-AI-Investment-Assistant",
       "stargazers_count": 0,
       "pushed_at": "2026-12-20T15:33:02Z"
-    },
-    {
-      "name": "prashantjangir-git-hub.github.io",
-      "fork": false,
-      "language": "HTML",
-      "description": "A thoughtfully designed digital space bringing projects, skills and development activity together through a clean, interactive interface.",
-      "html_url": "https://github.com/prashantjangir-git-hub/prashantjangir-git-hub.github.io",
-      "stargazers_count": 0,
-      "pushed_at": "2026-12-20T12:16:46Z"
     },
     {
       "name": "GandhiGPT",
