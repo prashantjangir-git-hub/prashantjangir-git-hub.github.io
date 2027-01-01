@@ -8,22 +8,22 @@
   },
   "repos": [
     {
-      "name": "prashantjangir-git-hub.github.io",
-      "fork": false,
-      "language": "HTML",
-      "description": "A thoughtfully designed digital space bringing projects, skills and development activity together through a clean, interactive interface.",
-      "html_url": "https://github.com/prashantjangir-git-hub/prashantjangir-git-hub.github.io",
-      "stargazers_count": 0,
-      "pushed_at": "2026-12-31T19:50:45Z"
-    },
-    {
       "name": "Guarded-AI-Investment-Assistant",
       "fork": false,
       "language": "Python",
       "description": "It is a deterministic access layer between a local LLM (Ollama) and a paper-trading account. The model only proposes JSON; code enforces schema, limits, intent grounding and hash-bound approval. Includes a 41-test prompt-injection suite. Python, stdlib only.",
       "html_url": "https://github.com/prashantjangir-git-hub/Guarded-AI-Investment-Assistant",
       "stargazers_count": 0,
-      "pushed_at": "2026-12-20T15:33:02Z"
+      "pushed_at": "2027-01-01T08:22:15Z"
+    },
+    {
+      "name": "prashantjangir-git-hub.github.io",
+      "fork": false,
+      "language": "HTML",
+      "description": "A thoughtfully designed digital space bringing projects, skills and development activity together through a clean, interactive interface.",
+      "html_url": "https://github.com/prashantjangir-git-hub/prashantjangir-git-hub.github.io",
+      "stargazers_count": 0,
+      "pushed_at": "2027-01-01T06:54:40Z"
     },
     {
       "name": "GandhiGPT",
